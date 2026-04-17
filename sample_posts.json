@@ -1,0 +1,27 @@
+[
+  {
+    "post_id": 1,
+    "timestamp": "2026-04-17T09:15:00Z",
+    "text": "I love this product! Amazing quality #happy 😊"
+  },
+  {
+    "post_id": 2,
+    "timestamp": "2026-04-17T09:20:00Z",
+    "text": "Worst service ever... so slow and terrible!! #fail"
+  },
+  {
+    "post_id": 3,
+    "timestamp": "2026-04-17T09:30:00Z",
+    "text": "It's okay, not bad but could be better."
+  },
+  {
+    "post_id": 4,
+    "timestamp": "2026-04-17T09:45:00Z",
+    "text": "Super fast delivery and great support from the team."
+  },
+  {
+    "post_id": 5,
+    "timestamp": "2026-04-17T10:00:00Z",
+    "text": "Not impressed with the update. It made the app slower."
+  }
+]
