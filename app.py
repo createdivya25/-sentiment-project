@@ -600,7 +600,6 @@ def home():
         try:
             records = load_records(uploaded_file)
             rows, summary = process_records(records)
-            request.session_data = {"rows": rows, "summary": summary}
             return render_template_string(HTML_TEMPLATE, rows=rows, summary=summary)
         except Exception as exc:  # noqa: BLE001
             return render_template_string(HTML_TEMPLATE, error=str(exc))
